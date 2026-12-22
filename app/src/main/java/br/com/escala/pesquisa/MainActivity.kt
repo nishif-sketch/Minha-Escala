@@ -107,7 +107,7 @@ class MainActivity : Activity() {
         nameInput = EditText(this).apply {
             hint = "Digite o nome ou parte do nome"
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_CAP_WORDS
         }
         panel.addView(nameInput, match())
